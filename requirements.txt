@@ -1,0 +1,28 @@
+# Core LangChain + Endee
+langchain-endee>=0.1.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+
+# Embeddings
+sentence-transformers>=2.7.0
+huggingface-hub>=0.23.0
+
+# Numpy (required by sentence-transformers + langchain-endee)
+numpy==2.0.0
+
+# LLMs (install at least one)
+langchain-google-genai>=2.0.0   # for Gemini
+# langchain-openai>=0.2.0       # for OpenAI (uncomment if using OpenAI)
+
+# PDF loading
+pypdf>=4.0.0
+pypdf2>=3.0.0
+
+# Streamlit UI
+streamlit>=1.35.0
+
+# Environment management
+python-dotenv>=1.0.0

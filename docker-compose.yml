@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  endee:
+    image: endeeio/endee-server:latest
+    container_name: endee-server
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./endee-data:/data
+    restart: unless-stopped
+    # Uncomment below to enable auth token
+    # environment:
+    #   - NDD_AUTH_TOKEN=my-secret-token
